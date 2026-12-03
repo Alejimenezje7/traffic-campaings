@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/plan.db
+.streamlit/secrets.toml
+*.pptx

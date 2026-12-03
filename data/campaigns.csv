@@ -1,0 +1,391 @@
+campaign_id,market,campaign,date_label,priority,category,start_week,end_week
+lam-eoss,LAM,EOSS,JAN 05- JAN 31,P1,Cross-Category,W1,W4
+lam-adizero-dropset-pro-climacool,LAM,ADIZERO DROPSET PRO & CLIMACOOL,JAN 14,P1,Training,W2,W2
+lam-br-clubs-home,LAM,BR CLUBS HOME,JAN TBC,P1,Football,W2,W2
+lam-mp1-predator-f50,LAM,MP1 : PREDATOR + F50,JAN 19,P1,Football,W3,W3
+lam-cl-clubs-home,LAM,CL CLUBS HOME,JAN TBC,P1,Football,W3,W3
+lam-co-clubs-home,LAM,CO CLUBS HOME,JAN TBC,P1,Football,W4,W4
+lam-adizero-evo-sl,LAM,ADIZERO EVO SL,FEB 02,P1,Running,W5,W5
+lam-carnaval-br,LAM,CARNAVAL- BR,FEB 4 - 10,P1,Cross-Category,W5,W5
+lam-cl-clubs-away,LAM,CL CLUBS AWAY,FEB TBC,P1,Football,W5,W5
+lam-co-clubs-away,LAM,CO CLUBS AWAY,FEB TBC,P1,Football,W6,W6
+lam-ar-clubs-third,LAM,AR CLUBS THIRD,FEB TBC,P1,Football,W6,W6
+lam-america-bb,LAM,AMERICA BB,FEB 16,P1,Football,W7,W7
+lam-wwc-omb-women,LAM,WWC OMB WOMEN,FEB 18,P1,Football,W7,W7
+lam-women-away-jsy,LAM,WOMEN AWAY JSY,FEB 18,P1,Football,W7,W7
+lam-brazil-pack,LAM,BRAZIL PACK,FEB TBC,P1,Football,W7,W7
+lam-dia-do-consumidor-br,LAM,DIA DO CONSUMIDOR BR,MAR TBC,P1,Cross-Category,W9,W9
+lam-hot-sale-co,LAM,HOT SALE CO,MAR TBC,P1,Cross-Category,W9,W9
+lam-stan-smith-w-fireshman-cla,LAM,STAN SMITH W/ FIRESHMAN CLA,MAR 18,P1,Originals / Skate,W11,W11
+lam-hyperboost-run-x,LAM,HYPERBOOST RUN & X,APRIL 1,P1,Running,W13,W13
+lam-mothers-day,LAM,MOTHERS DAY,,P1,Cross-Category,W13,W13
+lam-back-to-fitness,LAM,BACK TO FITNESS,,P2,Cross-Category,W53,W53
+lam-back-to-school,LAM,BACK TO SCHOOL,,P2,Cross-Category,W53,W53
+lam-adistar-xlg-ctrl-5,LAM,ADISTAR XLG & CTRL 5,JAN 4,P2,Originals / Skate,W1,W1
+lam-hyperboost,LAM,HYPERBOOST,(SOFT LAUNCH) JAN 7,P2,Running,W1,W1
+lam-comfort-walking,LAM,COMFORT WALKING,JAN,P2,Sportswear,W2,W2
+lam-nigerian-federation,LAM,NIGERIAN FEDERATION,JAN TBC,P2,Football,W2,W2
+lam-essentials,LAM,ESSENTIALS,FEB 1,P2,Sportswear,W5,W5
+lam-audi-mercedes-red-bull,LAM,"AUDI, MERCEDES & RED BULL",FEB 1,P2,Motorsport,W5,W5
+lam-rugby-ar,LAM,RUGBY AR,FEB 05,P2,SPSP,W5,W5
+lam-bob-marley,LAM,BOB MARLEY,FEB 6,P2,Football,W5,W5
+lam-messi-pack-1,LAM,MESSI PACK #1,FEB 10,P2,Football,W6,W6
+lam-anthony-edwards-3,LAM,ANTHONY EDWARDS 3,FEB 13,P2,Basketball,W6,W6
+lam-a-clubs-bringbacks,LAM,A-CLUBS BRINGBACKS,FEB TBC,P2,Football,W6,W6
+lam-valentines-day,LAM,VALENTINES DAY,,P2,Cross-Category,W6,W6
+lam-hb-euphoria-lt-w-sweats,LAM,HB EUPHORIA LT W/ SWEATS,FEB 18,P2,Originals / Skate,W7,W7
+lam-star-wars,LAM,STAR WARS,FEB TBC,P2,Originals / Skate,W7,W7
+lam-h-koumori,LAM,H. KOUMORI,FEB TBC,P2,Running,W7,W7
+lam-tennis-speed-x-australian-op,LAM,TENNIS SPEED X AUSTRALIAN OP.,FEB 16,P2,SPSP,W7,W7
+lam-agravic,LAM,AGRAVIC,FEB 22,P2,Outdoor,W8,W8
+lam-festival-fep-co,LAM,FESTIVAL/FEP CO,FEB - MAR TBC,P2,Cross-Category,W8,W8
+lam-rm-125-anniversary,LAM,RM 125 ANNIVERSARY,MAR 2,P2,Football,W9,W9
+lam-zne,LAM,ZNE,MAR 4,P2,Sportswear,W9,W9
+lam-lilo-stitch,LAM,LILO & STITCH,MAR TBC,P2,Originals / Skate,W10,W10
+lam-skate-top-court,LAM,SKATE TOP COURT,MAR 18,P2,Originals / Skate,W11,W11
+lam-br-clubs-away,LAM,BR CLUBS AWAY,MAR TBC,P2,Football,W12,W12
+lam-mp2,LAM,MP2,APR 4,P2,Football,W13,W13
+lam-star-wars-2,LAM,STAR WARS,MAR (MOV.APR) X-CATEGORY,P2,Sportswear,W13,W13
+lam-mickey-minnie,LAM,MICKEY & MINNIE,DEC,P3,Originals / Skate,W53,W53
+lam-adizero-pro-5,LAM,ADIZERO PRO 5,JAN 1,P3,Running,W53,W53
+lam-mickey-and-minnie,LAM,MICKEY AND MINNIE,JAN,P3,Sportswear,W1,W1
+lam-summer,LAM,SUMMER,,P3,Cross-Category,W1,W1
+lam-mark-gonzalez,LAM,MARK GONZALEZ,JAN 15,P3,Originals / Skate,W2,W2
+lam-classic-street,LAM,CLASSIC STREET,JAN,P3,Originals / Skate,W2,W2
+lam-satisfy-drop,LAM,SATISFY DROP,JAN 22,P3,Running,W3,W3
+lam-don-8,LAM,DON 8,FEB 1,P3,Basketball,W5,W5
+lam-cycling,LAM,CYCLING,FEB 01,P3,SPSP,W5,W5
+lam-classic-sport,LAM,CLASSIC SPORT,FEB,P3,Originals / Skate,W6,W6
+lam-minecraft,LAM,MINECRAFT,FEB,P3,Sportswear,W6,W6
+lam-song-for-the-mute,LAM,SONG FOR THE MUTE,FEB 16,P3,Running,W7,W7
+lam-care-bears,LAM,CARE BEARS,FEB TBC,P3,Originals / Skate,W8,W8
+lam-you-got-this,LAM,YOU GOT THIS,,P3,Statement,W8,W8
+lam-classic-sport-2,LAM,CLASSIC SPORT,"BW, CANDY CROC MAR",P3,Originals / Skate,W9,W9
+lam-futurecool,LAM,FUTURECOOL,APR 1,P3,Sportswear,W13,W13
+lam-liberty,LAM,LIBERTY,APR,P3,Originals / Skate,W13,W13
+lam-classic-street-2,LAM,CLASSIC STREET,"SUPERSTAR, X MODEL PACK PERFORATED APR",P3,Originals / Skate,W13,W13
+argentina-eoss-jan-04-jan-31,Argentina,EOSS JAN 04- JAN 31,TBC PLAN B 18 JAN - 31 JAN 20 % EXTRA CATÁLOGO OUTLET,P1,Cross-Category,W53,W4
+argentina-adizero-dropset-pro-climacool,Argentina,ADIZERO DROPSET PRO & CLIMACOOL,JAN 14 5918 U,P1,Training,W2,W2
+argentina-adistar-xlg-ctrl-5,Argentina,ADISTAR XLG & CTRL 5,JAN 20 5790 U,P1,Originals / Skate,W3,W3
+argentina-cah-leonas,Argentina,CAH LEONAS,FEB 04 TBC UNITS,P1,SPSP,W5,W5
+argentina-adizero-evo-sl,Argentina,ADIZERO EVO SL,FEB 04 8393 U,P1,Running,W5,W5
+argentina-wwc-chapter-1,Argentina,WWC CHAPTER 1,JSY + OMB WOMEN FEB 18 39.700 U,P1,Football,W7,W7
+argentina-online-sale,Argentina,ONLINE SALE,MAR 01 - 15,P1,Cross-Category,W9,W11
+argentina-ar-clubs-third,Argentina,AR CLUBS THIRD,MAR 03 48.350 U,P1,Football,W9,W9
+argentina-stan-smith-w-fireshman-cla,Argentina,STAN SMITH W/ FIRESHMAN CLA,MAR 18 5.980 U,P1,Originals / Skate,W11,W11
+argentina-hyperboost-run-x,Argentina,HYPERBOOST RUN & X,APRIL 1 5.124 U,P1,Running,W13,W13
+argentina-summer-growth,Argentina,SUMMER GROWTH,,P2,Cross-Category,W53,W53
+argentina-classic-street,Argentina,CLASSIC STREET,JAN 05 3940 U,P2,Originals / Skate,W1,W1
+argentina-comfort-walking,Argentina,COMFORT WALKING,JAN 11 8900 U,P2,Sportswear,W2,W2
+argentina-adizero-pro-5,Argentina,ADIZERO PRO 5,JAN 15 1850 U,P2,Running,W2,W2
+argentina-back-to-school,Argentina,BACK TO SCHOOL,JAN 15 - FEB 28,P2,Cross-Category,W2,W4
+argentina-mp1-predator-f50,Argentina,MP1 : PREDATOR +F50,JAN 19 16.200 U,P2,Football,W3,W3
+argentina-au-mercedes-red-bull,Argentina,"AU, MERCEDES & RED BULL",FEB 2 1400 U,P2,Motorsport,W5,W5
+argentina-essentials,Argentina,ESSENTIALS,FEB 03 12.763 U,P2,Sportswear,W5,W5
+argentina-valentines-day-voucher-15-selected-catalogue-fp-hibrido,Argentina,VALENTINES DAY - VOUCHER 15% SELECTED CATALOGUE FP-HIBRIDO,FEB O1 -16,P2,Cross-Category,W5,W7
+argentina-preactive-comms-leonas-pro-league,Argentina,PREACTIVE COMMS LEONAS PRO LEAGUE,,P2,Cross-Category,W5,W5
+argentina-a-clubs-bringbacks-feb-09,Argentina,A-CLUBS BRINGBACKS FEB 09,42.100 U,P2,Football,W6,W6
+argentina-messi-pack-1,Argentina,MESSI PACK #1,FEB 10 2470 U,P2,Football,W6,W6
+argentina-ae-3-comms-feb-14,Argentina,AE 3 COMMS FEB 14,1400 U,P2,Basketball,W7,W7
+argentina-hb-euphoria-lt-w-sweats,Argentina,HB EUPHORIA LT W/ SWEATS,FEB 18 1440 U,P2,Originals / Skate,W7,W7
+argentina-agravic,Argentina,AGRAVIC,FEB 22 717 U,P2,Outdoor,W8,W8
+argentina-zne,Argentina,ZNE,MAR 4 5597 U,P2,Sportswear,W9,W9
+argentina-harden-11,Argentina,HARDEN 11,MAR 10 140 U,P2,Basketball,W10,W10
+argentina-classic-sport,Argentina,CLASSIC SPORT,"BW, CANDY CROC MAR 17 4400 U",P2,Originals / Skate,W11,W11
+argentina-mp2,Argentina,MP2,APR 6 4.990 U,P2,Football,W13,W13
+argentina-classic-street-2,Argentina,CLASSIC STREET,"SUPERSTAR, X MODEL PACK PERFORATED APR 06 1540 U",P2,Originals / Skate,W13,W13
+argentina-ecm-2027,Argentina,ECM 2027,FOOTWEAR JAN 15 100 U,P3,Statement,W2,W2
+argentina-braindead-adventure,Argentina,BRAINDEAD ADVENTURE,JAN 14 200 U,P3,Statement,W2,W2
+argentina-hellstar,Argentina,HELLSTAR,JAN 20 314 U,P3,Statement,W3,W3
+argentina-rp-inter-miami-jan-19,Argentina,RP - INTER MIAMI JAN 19,CRM,P3,Statement,W3,W3
+argentina-aus-open,Argentina,AUS. OPEN,JAN 18 - JAN 31 A. ZVEREV TBC FECHAS,P3,Statement,W4,W4
+argentina-superclasico,Argentina,SUPERCLÁSICO,JAN TBC CRM,P3,Statement,W4,W4
+argentina-pk-og-sports,Argentina,PK OG SPORTS,FEB 04 3870 U,P3,Training,W5,W5
+argentina-violet,Argentina,VIOLET,FEB 04 TBC UNITS,P3,Statement,W5,W5
+argentina-classic-sport-2,Argentina,CLASSIC SPORT,FEB O9 9290 U,P3,Originals / Skate,W6,W6
+argentina-anylander-gfx,Argentina,ANYLANDER + GFX,FEB 09 - 4036 U CRM,P3,Statement,W6,W6
+argentina-mercedes-podium-pack-feb-15-940-u,Argentina,MERCEDES PODIUM PACK FEB 15 - 940 U,CRM,P3,Statement,W7,W7
+argentina-soft-lux,Argentina,SOFT LUX,FEB 16 - 6900 U CRM,P3,Statement,W7,W7
+argentina-star-wars,Argentina,STAR WARS,COMMS FEB 23 2690 U,P3,Originals / Skate,W8,W8
+argentina-festivales-growth,Argentina,FESTIVALES GROWTH,FEB 28 - MAR 07,P3,Cross-Category,W8,W9
+argentina-tyshawn-pack-1,Argentina,TYSHAWN PACK 1,MAR 04 950 U CRM,P3,Statement,W9,W9
+argentina-optime,Argentina,OPTIME,MAR 09 1382 U,P3,Training,W10,W10
+argentina-growth-training,Argentina,GROWTH TRAINING,MAR 08- MAR 17,P3,Cross-Category,W10,W10
+argentina-adizero-feather,Argentina,ADIZERO FEATHER,MAR 15 700 U,P3,SPSP,W11,W11
+argentina-growth-spw-denim,Argentina,GROWTH SPW DENIM,10.800 U MAR 18- MAR 28,P3,Cross-Category,W11,W12
+argentina-uvu,Argentina,UVU,APR 06 TBC U,P3,Training,W13,W13
+argentina-satisfy-drop-4,Argentina,SATISFY DROP #4,APR 09 TBC U,P3,Running,W13,W13
+brasil-adizero-pro-5,Brasil,ADIZERO PRO 5,JAN 1,P1,Running,W53,W53
+brasil-eoss,Brasil,EOSS,DEC - JAN 31,P1,Cross-Category,W53,W3
+brasil-carnaval,Brasil,CARNAVAL,JAN 14 - FEB 10,P1,Originals / Skate,W2,W3
+brasil-br-local-clubs,Brasil,BR LOCAL CLUBS-,CRF HOME JAN 29,P1,Football,W3,W3
+brasil-adizero-evo-sl,Brasil,ADIZERO EVO SL,FEB 02,P1,Running,W5,W6
+brasil-br-local-clubs-2,Brasil,BR LOCAL CLUBS-,CRI HOME FEB 5,P1,Football,W5,W5
+brasil-wwc-omb-women-br-team,Brasil,WWC OMB WOMEN + BR TEAM,FEB 18,P1,Football,W7,W8
+brasil-br-local-clubs-3,Brasil,BR LOCAL CLUBS-,CRU HOME FEB 26,P1,Football,W8,W8
+brasil-running-super,Brasil,RUNNING SUPER,MAR 2,P1,Running,W9,W10
+brasil-stan-smith-w-fireshman-cla,Brasil,STAN SMITH W/ FIRESHMAN CLA,MAR 18,P1,Originals / Skate,W10,W11
+brasil-consumers-day,Brasil,CONSUMER’S DAY,MAR 15,P1,Cross-Category,W10,W10
+brasil-hyperboost-run-x,Brasil,HYPERBOOST RUN & X,APRIL 1,P1,Running,W12,W13
+brasil-mothers-day,Brasil,MOTHERS DAY,,P1,Cross-Category,W12,W13
+brasil-back-to-school,Brasil,BACK TO SCHOOL,,P2,Cross-Category,W53,W53
+brasil-back-to-fitness,Brasil,BACK TO FITNESS,,P2,Cross-Category,W53,W53
+brasil-hyperboost,Brasil,HYPERBOOST,(SOFT LAUNCH) JAN 7,P2,Running,W1,W1
+brasil-adistar-xlg-ctrl-5,Brasil,ADISTAR XLG & CTRL 5,JAN 4,P2,Originals / Skate,W1,W1
+brasil-time-brasil-drop-2,Brasil,TIME BRASIL - DROP 2#,JAN 15 (Tik Tok’s Launch Event),P2,Originals / Skate,W2,W3
+brasil-classic-street,Brasil,CLASSIC STREET,JAN,P2,Originals / Skate,W2,W2
+brasil-carnaval-2,Brasil,CARNAVAL,JAN 14 - FEB 10,P2,Statement,W3,W5
+brasil-predator-f50,Brasil,PREDATOR F50,JAN 19,P2,Football,W3,W3
+brasil-audi-mercedes-red-bull,Brasil,"AUDI, MERCEDES & RED BULL",FEB 1,P2,Motorsport,W4,W5
+brasil-classic-sport,Brasil,CLASSIC SPORT,FEB,P2,Originals / Skate,W6,W6
+brasil-a-clubs-bringbacks,Brasil,A-CLUBS BRINGBACKS,FEB TBC,P2,Football,W6,W6
+brasil-adizero-evo-sl-2,Brasil,ADIZERO EVO SL,FEB 02,P2,Statement,W7,W7
+brasil-tennis-speed-x-australian-op,Brasil,TENNIS SPEED X AUSTRALIAN OP.,FEB 16,P2,SPSP,W7,W7
+brasil-agravic,Brasil,AGRAVIC,FEB 22,P2,Outdoor,W8,W8
+brasil-wwc-omb-women-br-team-2,Brasil,WWC OMB WOMEN + BR TEAM,FEB 18,P2,Statement,W9,W10
+brasil-rm-125-anniversary,Brasil,RM 125 ANNIVERSARY,MAR 2,P2,Football,W9,W10
+brasil-running-super-2,Brasil,RUNNING SUPER,MAR 2,P2,Statement,W10,W11
+brasil-zne,Brasil,ZNE,MAR 4,P2,Sportswear,W10,W10
+brasil-br-clubs-away,Brasil,BR CLUBS AWAY,MAR TBC,P2,Football,W11,W11
+brasil-classic-street-2,Brasil,CLASSIC STREET,"SUPERSTAR, X MODEL PACK PERFORATED APR",P2,Originals / Skate,W13,W13
+brasil-star-wars,Brasil,STAR WARS,MAR (MOV.APR) X-CATEGORY,P2,Sportswear,W13,W13
+brasil-mickey-minnie,Brasil,MICKEY & MINNIE,DEC,P3,Originals / Skate,W53,W53
+brasil-mickey-and-minnie,Brasil,MICKEY AND MINNIE,JAN,P3,Sportswear,W1,W1
+brasil-comfort-walking,Brasil,COMFORT WALKING,JAN,P3,Sportswear,W2,W2
+brasil-nigerian-federation,Brasil,NIGERIAN FEDERATION,JAN TBC,P3,Football,W2,W2
+brasil-satisfy-drop,Brasil,SATISFY DROP,JAN 22,P3,Running,W3,W3
+brasil-adizero-dropset-pro-climacool,Brasil,ADIZERO DROPSET PRO & CLIMACOOL,FEB 4,P3,Training,W4,W5
+brasil-essentials,Brasil,ESSENTIALS,FEB 1,P3,Sportswear,W5,W5
+brasil-anthony-edwards-3,Brasil,ANTHONY EDWARDS 3,FEB 13,P3,Basketball,W6,W6
+brasil-minecraft,Brasil,MINECRAFT,FEB,P3,Sportswear,W6,W6
+brasil-star-wars-2,Brasil,STAR WARS,FEB TBC,P3,Originals / Skate,W7,W7
+brasil-hb-euphoria-lt-w-sweats,Brasil,HB EUPHORIA LT W/ SWEATS,FEB 18,P3,Originals / Skate,W7,W7
+brasil-you-got-this,Brasil,YOU GOT THIS,,P3,Statement,W8,W8
+brasil-lilo-stitch,Brasil,LILO & STITCH,MAR TBC,P3,Originals / Skate,W9,W10
+brasil-classic-sport-2,Brasil,CLASSIC SPORT,"BW, CANDY CROC MAR",P3,Originals / Skate,W9,W9
+brasil-skate-top-court,Brasil,SKATE TOP COURT,MAR 18,P3,Originals / Skate,W10,W10
+brasil-mp2,Brasil,MP2,APR 4,P3,Football,W12,W13
+brasil-futurecool,Brasil,FUTURECOOL,APR 1,P3,Sportswear,W12,W13
+chile-eoss,Chile,EOSS,DEC 28 - JAN 31,P1,Cross-Category,W53,W4
+chile-outdoor-summer-campaign,Chile,OUTDOOR SUMMER CAMPAIGN,DEC 28 - JAN 12,P1,Outdoor,W53,W1
+chile-ea-colo-colo-home-10-am,Chile,EA COLO -COLO HOME 10 AM,JAN 13,P1,Statement,W2,W2
+chile-colo-colo-home,Chile,COLO -COLO HOME,JAN 14 TBC 17K,P1,Football,W2,W2
+chile-mp1-predator-f50,Chile,MP1 : PREDATOR + F50,JAN 21 5.4K,P1,Football,W3,W3
+chile-bad-bunny,Chile,BAD BUNNY,JAN TBD X LLEGDADAS VOL: TBD,P1,Statement,W3,W3
+chile-ea-uch-home,Chile,EA UCH HOME,JAN 27 10 AM UNITS?,P1,Statement,W4,W4
+chile-uch-home,Chile,UCH HOME,JAN 28 TBC 16K,P1,Football,W4,W4
+chile-adizero-dropset-pro-climacool,Chile,ADIZERO DROPSET PRO & CLIMACOOL,FEB 01 6.2k,P1,Training,W5,W6
+chile-agravic,Chile,AGRAVIC,FEB 22 2.9K,P1,Outdoor,W8,W8
+chile-rm-125-anniversary,Chile,RM 125 ANNIVERSARY,MAR 2 2K,P1,Football,W9,W9
+chile-stan-smith-w-fireshman-cla,Chile,STAN SMITH W/ FIRESHMAN CLA,MAR 18 3.1K,P1,Originals / Skate,W11,W12
+chile-hyperboost-run-x,Chile,HYPERBOOST RUN & X,APRIL 1 2.5K,P1,Running,W13,W13
+chile-og-sports,Chile,OG SPORTS,DIC 29 2.4K ARTS LIVE 12 DEC,P2,Training,W53,W53
+chile-hyperboost,Chile,HYPERBOOST,(SOFT LAUNCH) JAN 7 528 UNITS,P2,Running,W1,W1
+chile-comfort-walking,Chile,COMFORT WALKING,JAN 07 5.5 K,P2,Sportswear,W1,W2
+chile-australia-open-jan-17,Chile,AUSTRALIA OPEN JAN 17,XX TBCCCCC,P2,SPSP,W2,W2
+chile-adistar-xlg-ctrl-5,Chile,ADISTAR XLG & CTRL 5,JAN 20 2.3K,P2,Originals / Skate,W3,W4
+chile-growth-iniciative,Chile,GROWTH INICIATIVE:,CONJUNTOS DEPORTIVOS AS ALWAYS ON PLP UPDATED JAN 25,P2,Training,W4,W4
+chile-essentials,Chile,ESSENTIALS,FEB 1 3K,P2,Sportswear,W5,W5
+chile-audi-mercedes-red-bull,Chile,"AUDI, MERCEDES & RED BULL",FEB 2 3K,P2,Motorsport,W5,W5
+chile-back-to-school-back-to-sport-statement-banner-as-a-commercial-campaign,Chile,BACK TO SCHOOL/BACK TO SPORT STATEMENT BANNER AS A COMMERCIAL CAMPAIGN,DOUBLE IWP,P2,Cross-Category,W5,W11
+chile-a-clubs-bringbacks,Chile,A-CLUBS BRINGBACKS,FEB TBD,P2,Football,W6,W6
+chile-cc-away,Chile,CC AWAY,EA 10 AM FEB 03 TBC,P2,Statement,W6,W6
+chile-colo-colo-away,Chile,COLO-COLO AWAY,FEB 04 TBC 10.7k,P2,Football,W6,W6
+chile-uch-away,Chile,UCH AWAY,EA 10 AM FEB 17 TBC,P2,Statement,W7,W7
+chile-uch-away-2,Chile,UCH AWAY,FEB 18 TBC 5.5k,P2,Football,W7,W7
+chile-wwc-omb-women,Chile,WWC OMB WOMEN,FEB 18 1K UNITS,P2,Football,W7,W7
+chile-hyrox-competition-cl,Chile,HYROX COMPETITION CL,FEB 24,P2,Cross-Category,W8,W8
+chile-tennis-speed-x-australian-op,Chile,TENNIS SPEED X AUSTRALIAN OP.,FEB TBD 2.3k,P2,SPSP,W8,W8
+chile-terrace-icon-colo-colo,Chile,TERRACE ICON COLO COLO,MAR 04,P2,Football,W9,W9
+chile-terrace-icon-uch,Chile,TERRACE ICON UCH,MAR 04,P2,Football,W9,W9
+chile-members-exlusive-catalog-adiclub-commercial-action,Chile,MEMBERS EXLUSIVE CATALOG - ADICLUB COMMERCIAL ACTION,,P2,Originals / Skate,W9,W11
+chile-zne,Chile,ZNE,MAR 12 2K,P2,Sportswear,W10,W10
+chile-skate-top-court,Chile,SKATE TOP COURT,MAR 18 TBC,P2,Originals / Skate,W11,W12
+chile-free-hiker,Chile,FREE HIKER,MAR 23 UNITS TBC,P2,Outdoor,W12,W12
+chile-mp2,Chile,MP2,APR 4,P2,Football,W13,W13
+chile-star-wars,Chile,STAR WARS,APR 01 2.7K,P2,Statement,W13,W13
+chile-mickey-minnie,Chile,MICKEY & MINNIE,JAN 1 2.6 UNITS,P3,Originals / Skate,W53,W53
+chile-comfort-walking-2,Chile,COMFORT WALKING,JAN 01,P3,Sportswear,W53,W53
+chile-adizero-pro-5,Chile,ADIZERO PRO 5,JAN 1 943 UNITS,P3,Running,W53,W53
+chile-back-to-school-back-to-sport-url-comms,Chile,BACK TO SCHOOL /BACK TO SPORT URL & COMMS,JAN 04,P3,Cross-Category,W1,W4
+chile-integrated-plan-2-0-q-1,Chile,INTEGRATED PLAN 2.0 Q.1,,P3,Cross-Category,W1,W13
+chile-mp1-predator-f50-2,Chile,MP1 : PREDATOR + F50,JAN 14,P3,Football,W1,W2
+chile-hyrox-competition-cl-2,Chile,HYROX COMPETITION CL,FEB 15 - MAR 06,P3,Cross-Category,W5,W9
+chile-bob-marley,Chile,BOB MARLEY,FEB 6 485,P3,Football,W5,W5
+chile-valentines-day-04,Chile,VALENTINES DAY 04,FEB -FEB 14,P3,Cross-Category,W5,W6
+chile-minecraft,Chile,MINECRAFT,FEB 390 Units,P3,Sportswear,W6,W6
+chile-song-for-the-mute,Chile,SONG FOR THE MUTE,FEB 16 1.1k,P3,Running,W7,W7
+chile-hb-euphoria-lt-w-sweats,Chile,HB EUPHORIA LT W/ SWEATS,FEB 18 524 UNITS,P3,Originals / Skate,W7,W7
+chile-you-got-this,Chile,YOU GOT THIS,,P3,Statement,W8,W8
+chile-classic-sport,Chile,CLASSIC SPORT,FEB,P3,Originals / Skate,W8,W8
+chile-zne-2,Chile,ZNE,MAR 4 2.1k,P3,Sportswear,W9,W9
+chile-festivals-season-action-lollapalooza-local-events,Chile,FESTIVALS SEASON ACTION/ LOLLAPALOOZA & LOCAL EVENTS,FEB TBC,P3,Cross-Category,W10,W12
+chile-classic-sport-2,Chile,CLASSIC SPORT,"BW, CANDY CROC MAR",P3,Originals / Skate,W10,W10
+chile-f-f-tbd,Chile,F&F TBD,,P3,Cross-Category,W11,W11
+chile-chinese-jacket-product-action-tbd,Chile,CHINESE JACKET PRODUCT ACTION TBD,,P3,Originals / Skate,W12,W12
+chile-futurecool,Chile,FUTURECOOL,APR 1,P3,Sportswear,W13,W13
+chile-liberty,Chile,LIBERTY,APR,P3,Originals / Skate,W13,W13
+chile-classic-street,Chile,CLASSIC STREET,"SUPERSTAR, X MODEL PACK PERFORATED APR",P3,Originals / Skate,W13,W13
+colombia-eoss,Colombia,EOSS,DEC 26 - JAN 31,P1,Cross-Category,W53,W4
+colombia-comfort-walking,Colombia,COMFORT WALKING,JAN 4,P1,Sportswear,W1,W1
+colombia-adizero-dropset-pro-climacool,Colombia,ADIZERO DROPSET PRO & CLIMACOOL,JAN 14,P1,Training,W2,W2
+colombia-mp1-predator-f50,Colombia,MP1 : PREDATOR + F50,JAN 19,P1,Football,W3,W3
+colombia-co-clubs-home,Colombia,CO CLUBS HOME,JAN TBC,P1,Football,W4,W4
+colombia-audi-mercedes-red-bull,Colombia,"AUDI, MERCEDES & RED BULL",FEB 1,P1,Motorsport,W5,W5
+colombia-adizero-evo-sl,Colombia,ADIZERO EVO SL,FEB 19,P1,Running,W7,W7
+colombia-adizero,Colombia,ADIZERO,PRO 5 FEB 23,P1,Running,W7,W7
+colombia-women-away-jsy,Colombia,WOMEN AWAY JSY,FEB 18,P1,Football,W7,W7
+colombia-wwc-omb-women,Colombia,WWC OMB WOMEN,FEB 18,P1,Football,W7,W7
+colombia-co-clubs-away,Colombia,CO CLUBS AWAY,MAR TBC,P1,Football,W9,W9
+colombia-zne,Colombia,ZNE,MAR 8,P1,Sportswear,W10,W10
+colombia-stan-smith-w-fireshman-cla,Colombia,STAN SMITH W/ FIRESHMAN CLA,MAR 18,P1,Originals / Skate,W11,W11
+colombia-hot-sale-co,Colombia,HOT SALE CO,MAR TBC,P1,Cross-Category,W11,W11
+colombia-hyperboost-run-x,Colombia,HYPERBOOST RUN & X,APRIL 1,P1,Running,W13,W13
+colombia-ea-exclusive,Colombia,EA EXCLUSIVE,WHATSAPP 2 O 3 CAMPAÑAS,P2,Outdoor,W53,W53
+colombia-y2k,Colombia,Y2K,JAN 4,P2,Sportswear,W1,W1
+colombia-originals-sports,Colombia,ORIGINALS SPORTS,JAN 4,P2,Training,W1,W1
+colombia-back-to-fitness,Colombia,BACK TO FITNESS,,P2,Cross-Category,W1,W4
+colombia-back-to-school,Colombia,BACK TO SCHOOL,,P2,Cross-Category,W1,W4
+colombia-hyperboost,Colombia,HYPERBOOST,(SOFT LAUNCH) JAN 14,P2,Running,W2,W2
+colombia-mickey-minnie-friends,Colombia,MICKEY & MINNIE & FRIENDS,JAN 1,P2,Sportswear,W2,W2
+colombia-adistar-xlg-ctrl-5,Colombia,ADISTAR XLG & CTRL 5,JAN 20,P2,Originals / Skate,W3,W3
+colombia-essentials-q1,Colombia,ESSENTIALS Q1,FEB 1,P2,Sportswear,W5,W5
+colombia-soft-lux,Colombia,SOFT LUX,FEB 1,P2,Sportswear,W5,W5
+colombia-valentines-day,Colombia,VALENTINES DAY,,P2,Cross-Category,W5,W6
+colombia-festival-fep-co,Colombia,FESTIVAL/FEP CO,FEB - MAR TBC,P2,Cross-Category,W5,W12
+colombia-messi-pack-1,Colombia,MESSI PACK #1,FEB 10,P2,Football,W6,W6
+colombia-minecraft,Colombia,MINECRAFT,FEB,P2,Sportswear,W6,W6
+colombia-anthony-edwards-3,Colombia,ANTHONY EDWARDS 3,TBC,P2,Basketball,W6,W6
+colombia-hb-euphoria-lt-w-sweats,Colombia,HB EUPHORIA LT W/ SWEATS,FEB 18,P2,Originals / Skate,W7,W7
+colombia-star-wars,Colombia,STAR WARS,FEB TBC,P2,Originals / Skate,W7,W7
+colombia-splits-7k-preactivo-race-day-abr,Colombia,SPLITS 7K PREACTIVO - RACE DAY ABR,,P2,Cross-Category,W7,W13
+colombia-a-clubs-bringbacks-icons,Colombia,A-CLUBS BRINGBACKS / ICONS,FEB 27,P2,Football,W8,W8
+colombia-agravic,Colombia,AGRAVIC,FEB 22,P2,Outdoor,W8,W8
+colombia-care-bears,Colombia,CARE BEARS,FEB TBC,P2,Originals / Skate,W8,W8
+colombia-rm-125-anniversary,Colombia,RM 125 ANNIVERSARY,MAR 2,P2,Football,W9,W9
+colombia-essentials-q2,Colombia,ESSENTIALS Q2,MAR 1,P2,Sportswear,W9,W9
+colombia-pets,Colombia,PETS,MAR TBC,P2,Originals / Skate,W9,W9
+colombia-lilo-stitch,Colombia,LILO & STITCH,MAR TBC,P2,Originals / Skate,W10,W10
+colombia-denim,Colombia,DENIM,MAR 8 (MAR4),P2,Sportswear,W10,W10
+colombia-skate-top-court,Colombia,SKATE TOP COURT,MAR 18,P2,Originals / Skate,W11,W11
+colombia-mp2,Colombia,MP2,APR 4,P2,Football,W13,W13
+colombia-star-wars-2,Colombia,STAR WARS,MAR (MOV.APR) X-CATEGORY,P2,Sportswear,W13,W13
+colombia-mothers-day,Colombia,MOTHERS DAY,,P2,Cross-Category,W13,W13
+colombia-mickey-minnie,Colombia,MICKEY & MINNIE,DEC,P3,Originals / Skate,W53,W53
+colombia-nigerian-federation,Colombia,NIGERIAN FEDERATION,JAN TBC,P3,Football,W53,W53
+colombia-mark-gonzalez,Colombia,MARK GONZALEZ,JAN 15,P3,Originals / Skate,W2,W2
+colombia-classic-street,Colombia,CLASSIC STREET,JAN,P3,Originals / Skate,W2,W2
+colombia-bucaramanga,Colombia,BUCARAMANGA,JAN TBC,P3,Football,W3,W3
+colombia-satisfy-drop,Colombia,SATISFY DROP,JAN 22,P3,Running,W3,W3
+colombia-don-8,Colombia,DON 8,FEB 1,P3,Basketball,W4,W4
+colombia-cycling,Colombia,CYCLING,FEB 01,P3,SPSP,W5,W5
+colombia-classic-sport,Colombia,CLASSIC SPORT,FEB,P3,Originals / Skate,W6,W6
+colombia-song-for-the-mute,Colombia,SONG FOR THE MUTE,FEB 16,P3,Running,W7,W7
+colombia-you-got-this,Colombia,YOU GOT THIS,,P3,Statement,W8,W8
+colombia-classic-sport-2,Colombia,CLASSIC SPORT,"BW, CANDY CROC MAR",P3,Originals / Skate,W9,W9
+colombia-archive,Colombia,ARCHIVE,MAR 23,P3,Running,W12,W12
+mexico-eoss,México,EOSS,DEC - JAN 31,P1,Cross-Category,W53,W3
+mexico-comfort,México,COMFORT,WALKING JAN 01 43K units,P1,Sportswear,W53,W1
+mexico-adizero-dropset-pro-climacool,México,ADIZERO DROPSET PRO & CLIMACOOL,JAN 14 11k units,P1,Training,W2,W2
+mexico-mp1-predator-f50,México,MP1 : PREDATOR + F50,JAN 19 33k units,P1,Football,W3,W4
+mexico-valentines-day-promo-banner,México,VALENTINES DAY - PROMO BANNER,CATALOGO MEN / WOMEN,P1,Cross-Category,W4,W6
+mexico-adizero-evo-sl,México,ADIZERO EVO SL,FEB 04 5.8K units,P1,Running,W5,W5
+mexico-america-bringbacks-feb-9,México,AMERICA BRINGBACKS FEB 9,4.2k units,P1,Football,W6,W6
+mexico-women-away-fmf-jsy,México,WOMEN AWAY FMF JSY,FEB 18 25k units,P1,Football,W7,W8
+mexico-wwc-omb-women,México,WWC OMB WOMEN,FEB 18 3.4K units,P1,Football,W7,W7
+mexico-zne,México,ZNE,MAR 4 6.4k units,P1,Sportswear,W9,W10
+mexico-mss-promo-banner,México,MSS - PROMO BANNER,MAR,P1,Cross-Category,W10,W12
+mexico-stan-smith-w-fireshman-cla,México,STAN SMITH W/ FIRESHMAN CLA,MAR 18 7.8K units,P1,Originals / Skate,W11,W12
+mexico-mothers-day,México,MOTHERS DAY,,P1,Cross-Category,W13,W13
+mexico-hyperboost-run-x,México,HYPERBOOST RUN & X,APRIL 1 6.6K units,P1,Running,W13,W13
+mexico-simone-rocha,México,SIMONE ROCHA,JAN 01 708 units,P2,Training,W53,W53
+mexico-trends,México,TRENDS,JAN 01,P2,Cross-Category,W53,W1
+mexico-back-to-fitness-training-running-sportswear,México,BACK TO FITNESS/ TRAINING RUNNING & SPORTSWEAR,,P2,Cross-Category,W1,W2
+mexico-america-third,México,AMERICA THIRD,JAN 15 8.5k units,P2,Football,W2,W2
+mexico-adistar-xlg-ctrl-5,México,ADISTAR XLG & CTRL 5,JAN 20 6.4K,P2,Originals / Skate,W3,W3
+mexico-hyperboost,México,HYPERBOOST,(SOFT LAUNCH) JAN 22 962 units,P2,Running,W3,W4
+mexico-minena,México,MINENA,JAN 29,P2,Originals / Skate,W4,W4
+mexico-essentials-y2k,México,ESSENTIALS /Y2K,FEB 1 5.8 k units,P2,Sportswear,W5,W5
+mexico-motorsports-collection,México,MOTORSPORTS COLLECTION,FEB 1 60K units,P2,Motorsport,W5,W5
+mexico-star-wars,México,STAR WARS,FEB 09 10k units,P2,Originals / Skate,W6,W7
+mexico-trends-china-jacket-injection-packs,México,TRENDS: CHINA JACKET & INJECTION PACKS,FEB 8 5K UNITS + INJECTIONS,P2,Cross-Category,W6,W7
+mexico-hb-euphoria-lt-w,México,HB EUPHORIA LT W,FEB 18 / comms Feb 22 873 units,P2,Originals / Skate,W8,W8
+mexico-bob-marley,México,BOB MARLEY,FEB 18 2.7k units,P2,Football,W8,W8
+mexico-care-bears,México,CARE BEARS,MAR 1 4.8K units,P2,Originals / Skate,W9,W9
+mexico-rm-125-anniversary,México,RM 125 ANNIVERSARY,MAR 2 19K units,P2,Football,W9,W10
+mexico-spring-injections-packs-slides,México,SPRING: INJECTIONS PACKS & SLIDES,MAR 8,P2,Cross-Category,W10,W12
+mexico-adizero-pro-5,México,ADIZERO PRO 5,MAR 15 1.5K units,P2,Running,W11,W11
+mexico-willy-chavarria-f-c,México,WILLY CHAVARRIA F. C.,MAR 20 982 units,P2,Originals / Skate,W12,W12
+mexico-mp2,México,MP2,APR 6 37k units,P2,Football,W13,W13
+mexico-satisfy-drop,México,SATISFY DROP,APR,P2,Running,W13,W13
+mexico-mickey-and-minnie,México,MICKEY AND MINNIE,JAN 1 3.3K,P3,Sportswear,W53,W53
+mexico-tennis-speed-x-australian-op,México,TENNIS SPEED X AUSTRALIAN OP.,JAN 07 721 units,P3,SPSP,W1,W1
+mexico-star-wars-2,México,STAR WARS,X-CATEGORY JAN 04 8.7K UNITS,P3,Sportswear,W1,W1
+mexico-america-icons,México,AMERICA ICONS,JAN 20 3K units,P3,Football,W3,W3
+mexico-tuanl-icons,México,TUANL ICONS,JAN 21 450 units,P3,Football,W3,W3
+mexico-2-match-fmf,México,2 Match FMF,,P3,Statement,W3,W3
+mexico-sftm,México,SFTM,FEB 04 436 units,P3,Running,W5,W5
+mexico-soft-lux,México,SOFT LUX,JAN 01 20K units,P3,Sportswear,W5,W5
+mexico-minecraft,México,MINECRAFT,FEB 1 / comms feb 8 12K units,P3,Sportswear,W6,W6
+mexico-a-clubs-bringbacks-feb-12,México,A-CLUBS BRINGBACKS FEB 12,10k units,P3,Football,W6,W6
+mexico-hyrox-cancun,México,HYROX CANCUN,FEB 18-21,P3,Statement,W7,W7
+mexico-women-away-feds-jsy,México,WOMEN AWAY FEDS JSY,FEB 18 6.5k units,P3,Football,W7,W7
+mexico-h-koumori,México,H. KOUMORI,FEB 22 300 units,P3,Running,W8,W8
+mexico-3-match-fmf-femenil,México,3 Match FMF femenil,,P3,Statement,W8,W8
+mexico-you-got-this,México,YOU GOT THIS,,P3,Statement,W8,W8
+mexico-classic-sport,México,CLASSIC SPORT,"BW, CANDY CROC MAR",P3,Originals / Skate,W9,W9
+mexico-lilo-stitch,México,LILO & STITCH,MAR 01 1.8k units,P3,Originals / Skate,W9,W9
+mexico-hyrox-gdl,México,HYROX GDL,MAR 19-21,P3,Statement,W10,W11
+mexico-fmf-vs-usa,México,FMF VS USA,MAR 25 Semifinals,P3,Statement,W12,W12
+mexico-fmf,México,FMF,MAR 25 FINALS,P3,Statement,W12,W12
+mexico-futurecool,México,FUTURECOOL,APR 1,P3,Sportswear,W13,W13
+peru-eoss,Perú,EOSS,DEC 26 - JAN 31,P1,Cross-Category,W53,W4
+peru-adizero-dropset-pro-climacool,Perú,ADIZERO DROPSET PRO & CLIMACOOL,JAN 14,P1,Training,W2,W3
+peru-back-to-school,Perú,BACK TO SCHOOL,JAN 15,P1,Cross-Category,W2,W10
+peru-mp1-predator-f50,Perú,MP1 : PREDATOR + F50,JAN 25,P1,Football,W4,W4
+peru-adizero-evo-sl,Perú,ADIZERO EVO SL,FEB 02,P1,Running,W5,W5
+peru-comfort-walking,Perú,COMFORT WALKING,FEB 10,P1,Sportswear,W6,W6
+peru-wwc-omb-away-jsy,Perú,WWC OMB | AWAY JSY,FEB 18,P1,Football,W7,W8
+peru-zne,Perú,ZNE,MAR 4,P1,Sportswear,W9,W9
+peru-rm-125-anniversary,Perú,RM 125 ANNIVERSARY,MAR 11,P1,Football,W10,W10
+peru-stan-smith-w-fireshman-cla,Perú,STAN SMITH W/ FIRESHMAN CLA,MAR 18,P1,Originals / Skate,W11,W12
+peru-hyperboost-run-x,Perú,HYPERBOOST RUN & X,APRIL 1,P1,Running,W13,W13
+peru-mothers-day,Perú,MOTHERS DAY,,P1,Cross-Category,W13,W13
+peru-og-sport-aop-pack,Perú,OG SPORT AOP PACK,DEC 29,P2,Training,W53,W53
+peru-fpf,Perú,FPF,,P2,Cross-Category,W53,W13
+peru-hyperboost,Perú,HYPERBOOST,(SOFT LAUNCH) JAN 7,P2,Running,W1,W1
+peru-australian-open,Perú,AUSTRALIAN OPEN,JAN 7,P2,SPSP,W1,W1
+peru-golf,Perú,GOLF,JAN 11,P2,Cross-Category,W2,W2
+peru-mp1-predator-f50-2,Perú,MP1 : PREDATOR + F50,JAN 19,P2,Football,W3,W3
+peru-cusco-h-a-3,Perú,"CUSCO H, A, 3",JAN 19,P2,Football,W3,W3
+peru-adistar-xlg-ctrl-5,Perú,ADISTAR XLG & CTRL 5,JAN 25,P2,Originals / Skate,W4,W4
+peru-essentials,Perú,ESSENTIALS,FEB 1,P2,Sportswear,W5,W5
+peru-audi-mercedes-red-bull,Perú,"AUDI, MERCEDES & RED BULL",FEB 4,P2,Motorsport,W5,W5
+peru-messi-pack-1,Perú,MESSI PACK #1,FEB 10,P2,Football,W6,W6
+peru-a-clubs-bringbacks,Perú,A-CLUBS BRINGBACKS,FEB 8,P2,Football,W6,W6
+peru-hb-euphoria-lt-w-sweats,Perú,HB EUPHORIA LT W/ SWEATS,FEB 18,P2,Originals / Skate,W7,W7
+peru-tennis-speed-feather,Perú,TENNIS SPEED / FEATHER,FEB 16,P2,SPSP,W7,W7
+peru-redemption-week,Perú,REDEMPTION WEEK,FEB 15,P2,Cross-Category,W7,W7
+peru-agravic-amancay,Perú,AGRAVIC / AMANCAY,FEB 22,P2,Outdoor,W8,W8
+peru-lamine-yamal-pack,Perú,LAMINE YAMAL PACK,FEB 25,P2,Football,W8,W8
+peru-ctt,Perú,CTT,MAR 1,P2,Originals / Skate,W9,W9
+peru-maraton-lima-42k-adios-pro-5,Perú,MARATON LIMA 42K / ADIOS PRO 5,MAR 1,P2,Running,W9,W13
+peru-anylander,Perú,ANYLANDER,MARCH 8,P2,Outdoor,W10,W10
+peru-y2k-retro,Perú,Y2K /RETRO,MARCH 8,P2,Cross-Category,W10,W10
+peru-pet-range,Perú,PET RANGE,MAR 18,P2,Originals / Skate,W11,W11
+peru-lilo-stitch,Perú,LILO & STITCH,MAR 15,P2,Originals / Skate,W11,W11
+peru-mss,Perú,MSS,MARCH 15,P2,Cross-Category,W11,W13
+peru-mp2,Perú,MP2,APR 4,P2,Football,W13,W13
+peru-padel,Perú,PADEL,DEC 28,P3,Cross-Category,W53,W53
+peru-mickey-minnie-og-spw,Perú,MICKEY & MINNIE OG/SPW,JAN 4,P3,Sportswear,W1,W1
+peru-violet-drop-1,Perú,VIOLET DROP #1,JAN 15,P3,Statement,W2,W2
+peru-soft-lux,Perú,SOFT LUX,FEB 1,P3,Sportswear,W5,W5
+peru-bob-marley,Perú,BOB MARLEY,FEB 6,P3,Football,W5,W5
+peru-minecraft,Perú,MINECRAFT,FEB 1,P3,Sportswear,W6,W6
+peru-h-koumori,Perú,H. KOUMORI,FEB 15,P3,Running,W7,W7
+peru-anthony-edwards-3,Perú,ANTHONY EDWARDS 3,FEB 20,P3,Basketball,W7,W7
+peru-care-bears,Perú,CARE BEARS,FEB 15,P3,Originals / Skate,W8,W8
+peru-song-for-the-mute,Perú,SONG FOR THE MUTE,FEB 22,P3,Running,W8,W8
+peru-optime,Perú,OPTIME,MARCH 1,P3,Training,W9,W9
+peru-denim-growth,Perú,DENIM GROWTH,MARCH 29,P3,Cross-Category,W13,W13
+peru-futurecool,Perú,FUTURECOOL,APR 1,P3,Sportswear,W13,W13
